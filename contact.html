@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact | 7 Star Interior</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="nav-container">
+        <a href="index.html" class="logo">7 Star <span>Interior</span></a>
+        <button class="hamburger" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+        <nav class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="services.html">Services</a>
+          <a href="projects.html">Projects</a>
+          <a href="testimonials.html">Testimonials</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <p class="section-subtitle">Book a Consultation</p>
+          <h1>Let’s create a space that feels extraordinary.</h1>
+          <p>Share your goals and we will help shape the right design approach.</p>
+        </div>
+      </section>
+
+      <section class="section-padding container contact-grid">
+        <div class="contact-info reveal">
+          <h2 class="section-title">Get in touch</h2>
+          <p>We welcome enquiries for residential, commercial, and turnkey interior projects.</p>
+          <ul class="contact-list">
+            <li>Phone: +971 50 123 4567</li>
+            <li>Email: hello@7starinterior.com</li>
+            <li>Location: Dubai, UAE</li>
+          </ul>
+        </div>
+
+        <div class="review-box reveal">
+          <form id="contactForm" class="contact-form">
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input id="name" type="text" class="form-input" />
+              <div class="error-message"></div>
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input id="email" type="email" class="form-input" />
+              <div class="error-message"></div>
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone</label>
+              <input id="phone" type="text" class="form-input" />
+            </div>
+            <div class="form-group">
+              <label for="service">Service Needed</label>
+              <select id="service" class="form-input">
+                <option value="Residential Design">Residential Design</option>
+                <option value="Commercial Interiors">Commercial Interiors</option>
+                <option value="Turnkey Fit-Out">Turnkey Fit-Out</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Project Details</label>
+              <textarea id="message" rows="5" class="form-input"></textarea>
+              <div class="error-message"></div>
+            </div>
+            <button type="submit" class="btn btn-primary">Send Inquiry</button>
+            <div id="formSuccess" class="success-message"></div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-info">
+            <div class="footer-logo">7 Star <span>Interior</span></div>
+            <p>Creating timeless interiors that elevate homes and businesses with elegance.</p>
+          </div>
+          <div class="footer-links">
+            <h4>Explore</h4>
+            <ul>
+              <li><a href="about.html">About</a></li>
+              <li><a href="services.html">Services</a></li>
+              <li><a href="projects.html">Projects</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

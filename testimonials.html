@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Testimonials | 7 Star Interior</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="nav-container">
+        <a href="index.html" class="logo">7 Star <span>Interior</span></a>
+        <button class="hamburger" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+        <nav class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="services.html">Services</a>
+          <a href="projects.html">Projects</a>
+          <a href="testimonials.html">Testimonials</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <p class="section-subtitle">Client Stories</p>
+          <h1>Trusted by clients who value craftsmanship and calm luxury.</h1>
+          <p>Here is what our clients have to say about their experience with 7 Star Interior.</p>
+        </div>
+      </section>
+
+      <section class="section-padding container">
+        <div class="testimonial-slider reveal">
+          <div class="slide active">
+            <p>“The team brought our vision to life with impeccable taste and a flawless process.”</p>
+            <h3>Sarah M.</h3>
+            <span>Private Residence</span>
+          </div>
+          <div class="slide">
+            <p>“Every detail felt considered, elegant, and beautifully executed.”</p>
+            <h3>Daniel R.</h3>
+            <span>Executive Office</span>
+          </div>
+          <div class="slide">
+            <p>“They made our space feel elevated, welcoming, and truly unique.”</p>
+            <h3>Nadia L.</h3>
+            <span>Luxury Villa</span>
+          </div>
+          <div class="slider-dots">
+            <button class="slider-dot active" aria-label="Show testimonial one"></button>
+            <button class="slider-dot" aria-label="Show testimonial two"></button>
+            <button class="slider-dot" aria-label="Show testimonial three"></button>
+          </div>
+        </div>
+
+        <div class="review-box reveal">
+          <h2 class="section-title">Leave a review</h2>
+          <form id="reviewForm" class="contact-form">
+            <div class="form-group">
+              <label for="revName">Your Name</label>
+              <input id="revName" type="text" class="form-input" />
+              <div class="error-message"></div>
+            </div>
+            <div class="form-group">
+              <label for="revProject">Project Type</label>
+              <input id="revProject" type="text" class="form-input" />
+              <div class="error-message"></div>
+            </div>
+            <div class="form-group">
+              <label for="revRating">Rating</label>
+              <select id="revRating" class="form-input">
+                <option value="5">5 Stars</option>
+                <option value="4">4 Stars</option>
+                <option value="3">3 Stars</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="revComment">Your Review</label>
+              <textarea id="revComment" rows="5" class="form-input"></textarea>
+              <div class="error-message"></div>
+            </div>
+            <button type="submit" class="btn btn-primary">Submit Review</button>
+            <div id="reviewSuccess" class="success-message"></div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-info">
+            <div class="footer-logo">7 Star <span>Interior</span></div>
+            <p>Creating timeless interiors that elevate homes and businesses with elegance.</p>
+          </div>
+          <div class="footer-links">
+            <h4>Explore</h4>
+            <ul>
+              <li><a href="about.html">About</a></li>
+              <li><a href="services.html">Services</a></li>
+              <li><a href="projects.html">Projects</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Projects | 7 Star Interior</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="nav-container">
+        <a href="index.html" class="logo">7 Star <span>Interior</span></a>
+        <button class="hamburger" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+        <nav class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="services.html">Services</a>
+          <a href="projects.html">Projects</a>
+          <a href="testimonials.html">Testimonials</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <p class="section-subtitle">Selected Work</p>
+          <h1>Luxury interiors shaped with intention and presence.</h1>
+          <p>Explore a glimpse of our recent residential and commercial transformations.</p>
+        </div>
+      </section>
+
+      <section class="section-padding container">
+        <div class="portfolio-filters reveal">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="residential">Residential</button>
+          <button class="filter-btn" data-filter="commercial">Commercial</button>
+          <button class="filter-btn" data-filter="villa">Villa</button>
+        </div>
+
+        <div class="portfolio-grid">
+          <article class="portfolio-item reveal" data-category="residential" data-desc="A warm modern kitchen crafted for entertaining with bespoke cabinetry and sculptural lighting." data-client="Private Client" data-location="Dubai" data-year="2025">
+            <img src="assets/images/luxury_kitchen.png" alt="Luxury kitchen design" />
+            <div class="portfolio-overlay">
+              <p>Residential</p>
+              <h3>Velvet Residence</h3>
+            </div>
+          </article>
+          <article class="portfolio-item reveal" data-category="villa" data-desc="An airy villa retreat with rich textures, soft neutrals, and elegant lounge areas." data-client="Luxury Villa Owner" data-location="Abu Dhabi" data-year="2024">
+            <img src="assets/images/luxury_bedroom.png" alt="Luxury bedroom design" />
+            <div class="portfolio-overlay">
+              <p>Villa</p>
+              <h3>Golden Hour Villa</h3>
+            </div>
+          </article>
+          <article class="portfolio-item reveal" data-category="commercial" data-desc="A boutique office interior designed for focus, comfort, and contemporary branding." data-client="Creative Agency" data-location="Sharjah" data-year="2023">
+            <img src="assets/images/commercial_office.png" alt="Commercial office interior" />
+            <div class="portfolio-overlay">
+              <p>Commercial</p>
+              <h3>Studio Meridian</h3>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <div id="lightbox-modal" class="lightbox-modal">
+        <div class="lightbox-content">
+          <button id="close-lightbox" class="lightbox-close" aria-label="Close preview">×</button>
+          <div class="lightbox-image-container">
+            <img src="" alt="Project preview" />
+          </div>
+          <div class="lightbox-details">
+            <p class="lightbox-category"></p>
+            <h3></h3>
+            <p></p>
+            <div class="lightbox-meta">
+              <div><strong>Client</strong><span id="meta-client"></span></div>
+              <div><strong>Location</strong><span id="meta-location"></span></div>
+              <div><strong>Year</strong><span id="meta-year"></span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-info">
+            <div class="footer-logo">7 Star <span>Interior</span></div>
+            <p>Creating timeless interiors that elevate homes and businesses with elegance.</p>
+          </div>
+          <div class="footer-links">
+            <h4>Explore</h4>
+            <ul>
+              <li><a href="about.html">About</a></li>
+              <li><a href="services.html">Services</a></li>
+              <li><a href="projects.html">Projects</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
