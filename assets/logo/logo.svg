@@ -1,0 +1,14 @@
+﻿<svg width="240" height="64" viewBox="0 0 240 64" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="brandGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1976D2" />
+      <stop offset="100%" stop-color="#FF9800" />
+    </linearGradient>
+  </defs>
+  <rect width="240" height="64" rx="16" fill="#fff" />
+  <path d="M24 12L40 32L24 52L8 32Z" fill="#1976D2" />
+  <path d="M22 11L38 31L22 51L6 31Z" fill="#F44336" opacity="0.8" />
+  <path d="M18 20L28 32L18 44L8 32Z" fill="#FF9800" opacity="0.95" />
+  <text x="56" y="36" font-family="Poppins, sans-serif" font-size="18" font-weight="700" fill="#0F172A">7 Star</text>
+  <text x="56" y="52" font-family="Inter, sans-serif" font-size="12" fill="#64748B">Enterprises</text>
+</svg>
